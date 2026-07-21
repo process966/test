@@ -1,0 +1,8 @@
+作用：版本切换
+命令形式：git reset --hard commitID
+   commitID可以使用git-log或git log 指令查看
+如何查看已经删除的记录？
+  git reflog
+ 这个指令可以看到已经删除的提交记录
+
+git status

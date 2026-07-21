@@ -1,0 +1,13 @@
+command[-options][parameter],例子：ls-l/home/itheima
+命令：即Linx操作指令，是 系统内置的程序，可以以字符的形式去使用
+命令行：即Linux终端，可以提供字符化的操作页面供命令执行
+
+
+
+pwd：查看当前位置
+ls：列出当前目录所有文件
+cd：去目标文件
+mkdir：创建目录   mkdir -p创建路径上所有文件
+touch：创建空白文本文件
+cat 加参数：查看文件内容。
+more ：翻页查看
